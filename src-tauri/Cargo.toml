@@ -1,0 +1,24 @@
+[package]
+name = "lightroom-gpx-geotagger"
+version = "0.1.0"
+description = "A local Lightroom catalog + GPX sidecar geotagging workbench"
+authors = ["cyp0633"]
+edition = "2021"
+
+[lib]
+name = "lightroom_gpx_geotagger_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+quick-xml = "0.36"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+thiserror = "1"
+

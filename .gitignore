@@ -1,0 +1,16 @@
+node_modules
+dist
+src-tauri/target
+*.log
+.cache
+build
+example_photos
+example_photos_backup
+*.gpx
+*.kml
+*.kmz
+geotag-run-*.json
+geotag-report-*.csv
+lightroom-gps-sync-*.tsv
+lightroom-gps-sync-diagnostics-*.txt
+exiv2_readme.md
